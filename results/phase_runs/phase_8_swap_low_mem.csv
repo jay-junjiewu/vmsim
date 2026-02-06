@@ -1,0 +1,3 @@
+swap,tlb_hit_rate,page_fault_rate,swap_ins,swap_outs,cycles,amat
+True,0.08552,0.89474,15743,15997,3623248960,72465
+False,0.08552,0.89474,0,0,2048948960,40979

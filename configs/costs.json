@@ -1,0 +1,7 @@
+{
+  "tlb_hit": 1,
+  "page_walk": 20,
+  "page_fault": 10000,
+  "disk_read": 100000,
+  "disk_write": 100000
+}

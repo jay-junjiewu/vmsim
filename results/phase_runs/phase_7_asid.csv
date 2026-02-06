@@ -1,0 +1,3 @@
+tlb_asid,tlb_hit_rate,page_fault_rate,cycles,amat
+True,0.10464,0.59358,1624930720,32498.6
+False,0.00174,0.59358,1625136520,32502.7
